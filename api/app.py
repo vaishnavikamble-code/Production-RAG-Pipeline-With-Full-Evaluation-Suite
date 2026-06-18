@@ -1,0 +1,10 @@
+"""API entrypoint for the RAG system."""
+
+from fastapi import FastAPI
+
+app = FastAPI()
+
+
+@app.get("/")
+def read_root():
+    return {"message": "RAG API is running."}

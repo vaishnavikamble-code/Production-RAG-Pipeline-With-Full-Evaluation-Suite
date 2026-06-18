@@ -1,0 +1,11 @@
+langchain-community
+chromadb
+sentence-transformers
+pdfplumber
+pypdf
+fastapi
+uvicorn
+ragas
+pandas
+openai
+python-dotenv
